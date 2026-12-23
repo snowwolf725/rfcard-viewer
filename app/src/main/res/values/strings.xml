@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">Read-only: lists the CA combos each RF card declares. Nothing on the phone is changed.</string>
+    <string name="detect_failed">Auto-detection failed</string>
+    <string name="detect_failed_hint">Auto-detection needs root: card files live in the firmware partition and the active card number comes from the modem RF scan. Without root, import .mbn files instead.</string>
+    <string name="retry">Retry detection</string>
+    <string name="import_mbn">Import .mbn</string>
+    <string name="redetect">Re-detect</string>
+    <string name="active_card">Active RF card: %1$s</string>
+    <string name="active_unknown">Could not confirm the active card (tap a card below to view it)</string>
+    <string name="all_cards">All cards (%1$d) — tap for details</string>
+    <string name="active_badge"> ● Active</string>
+    <string name="legacy_card">Legacy card</string>
+    <string name="modern_card">New card</string>
+    <string name="counts">%1$s · LTE %2$d · EN-DC %3$d · NR-CA %4$d</string>
+    <string name="back_home">← Back</string>
+    <string name="kind_counts">%1$s (%2$d kinds / %3$d combos)</string>
+    <string name="search_hint">Search combos, e.g. 41C or n78</string>
+    <string name="showing">Showing %1$d kinds; tap to see variant details (UL placement, antenna enums).</string>
+    <string name="starting">Starting</string>
+    <string name="checking_root">Checking root access</string>
+    <string name="parsing_import">Parsing imported files</string>
+    <string name="no_root">su did not grant root access</string>
+    <string name="listing_cards">Listing RF cards in firmware</string>
+    <string name="no_cards">No RF card files found in the firmware partition</string>
+    <string name="reading_files">Reading and parsing %1$d card files</string>
+    <string name="unparseable">None of the card files could be parsed</string>
+    <string name="reading_scan">Reading the modem RF scan</string>
+    <string name="scan_missing">The RF scan file is missing or unparseable; the active card cannot be confirmed.</string>
+    <string name="scan_ambiguous">Scan result %1$d matches both new card %2$s and legacy card %3$s; showing the legacy card as active.</string>
+    <string name="scan_no_file">The scan points to card %1$d, but no matching card file exists in firmware.</string>
+    <string name="efs_override">The active card is the EFS override version (%1$s), not the firmware original.</string>
+    <string name="scan_failed">Could not read the RF scan (%1$s). Listing all cards; tap to view.</string>
+    <string name="cannot_read">%1$s: cannot read</string>
+    <string name="unknown_format">Not a recognized RF card format</string>
+    <string name="no_parseable_files">No parseable files</string>
+    <string name="import_note">Import mode: the active card is unknown.</string>
+    <string name="import_img">Import .img</string>
+    <string name="parsing_img">Extracting RF cards from image</string>
+    <string name="no_cards_in_img">No RF card files found in this image (expected image/modem_pr/...)</string>
+    <string name="img_note">Import mode (modem.img): the active card is unknown.</string>
+</resources>

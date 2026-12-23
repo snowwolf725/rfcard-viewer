@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">唯讀檢視：列出每張 RF card 宣告的 CA 組合，不修改手機任何設定。</string>
+    <string name="detect_failed">自動偵測失敗</string>
+    <string name="detect_failed_hint">自動偵測需要 root：卡片檔案在韌體分割區，目前生效的卡號要讀 modem 的 RF 掃描結果。沒有 root 時可以改用匯入 .mbn 檔案檢視。</string>
+    <string name="retry">重試偵測</string>
+    <string name="import_mbn">匯入 .mbn</string>
+    <string name="redetect">重新偵測</string>
+    <string name="active_card">目前生效的 RF card：%1$s</string>
+    <string name="active_unknown">未能確認目前生效的卡（可手動點選下方卡片檢視）</string>
+    <string name="all_cards">全部卡片（%1$d），點選查看詳情</string>
+    <string name="active_badge"> ● 目前生效</string>
+    <string name="legacy_card">舊式卡</string>
+    <string name="modern_card">新式卡</string>
+    <string name="counts">%1$s · LTE %2$d 組 · EN-DC %3$d 組 · NR-CA %4$d 組</string>
+    <string name="back_home">← 返回主頁</string>
+    <string name="kind_counts">%1$s（%2$d 種 / %3$d 組）</string>
+    <string name="search_hint">搜尋組合，例如 41C 或 n78</string>
+    <string name="showing">顯示 %1$d 種組合；點開看 variant 明細（上行位置、天線 enum）。</string>
+    <string name="starting">啟動中</string>
+    <string name="checking_root">檢查 root 權限</string>
+    <string name="parsing_import">解析匯入的檔案</string>
+    <string name="no_root">su 未授予 root 權限</string>
+    <string name="listing_cards">列出韌體裡的 RF card</string>
+    <string name="no_cards">在韌體分割區找不到 RF card 檔案</string>
+    <string name="reading_files">讀取並解析 %1$d 個卡片檔案</string>
+    <string name="unparseable">卡片檔案都無法解析</string>
+    <string name="reading_scan">讀取 modem 的 RF 掃描結果</string>
+    <string name="scan_missing">RF 掃描檔不存在或無法解析，無法確認目前生效的卡。</string>
+    <string name="scan_ambiguous">掃描結果 %1$d 同時對應新式卡 %2$s 與舊式卡 %3$s，先以舊式卡標示。</string>
+    <string name="scan_no_file">掃描結果指向卡號 %1$d，但韌體裡沒有對應的卡片檔案。</string>
+    <string name="efs_override">目前生效的是 EFS override 版本（%1$s），不是韌體原卡。</string>
+    <string name="scan_failed">無法讀取 RF 掃描結果（%1$s），以下先列出全部卡片，可手動點選。</string>
+    <string name="cannot_read">%1$s：無法讀取</string>
+    <string name="unknown_format">不是認得的 RF card 格式</string>
+    <string name="no_parseable_files">沒有可解析的檔案</string>
+    <string name="import_note">匯入模式：無法得知目前生效的卡。</string>
+    <string name="import_img">匯入 .img</string>
+    <string name="parsing_img">從映像檔提取 RF card</string>
+    <string name="no_cards_in_img">這個映像檔裡找不到 RF card 檔案（預期 image/modem_pr/...）</string>
+    <string name="img_note">匯入模式（modem.img）：無法得知目前生效的卡。</string>
+</resources>

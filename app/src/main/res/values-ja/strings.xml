@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">読み取り専用：各 RF card が宣言する CA コンボを表示します。端末の設定は変更しません。</string>
+    <string name="detect_failed">自動検出に失敗しました</string>
+    <string name="detect_failed_hint">自動検出には root が必要です。カードファイルはファームウェアパーティションにあり、有効なカード番号はモデムの RF スキャン結果から読み取ります。root がない場合は .mbn ファイルをインポートしてください。</string>
+    <string name="retry">検出を再試行</string>
+    <string name="import_mbn">.mbn をインポート</string>
+    <string name="redetect">再検出</string>
+    <string name="active_card">有効な RF card：%1$s</string>
+    <string name="active_unknown">有効なカードを確認できませんでした（下のカードをタップして表示）</string>
+    <string name="all_cards">すべてのカード（%1$d）— タップで詳細</string>
+    <string name="active_badge"> ● 有効</string>
+    <string name="legacy_card">旧式カード</string>
+    <string name="modern_card">新式カード</string>
+    <string name="counts">%1$s · LTE %2$d · EN-DC %3$d · NR-CA %4$d</string>
+    <string name="back_home">← 戻る</string>
+    <string name="kind_counts">%1$s（%2$d 種類 / %3$d コンボ）</string>
+    <string name="search_hint">コンボを検索（例：41C、n78）</string>
+    <string name="showing">%1$d 種類を表示中。タップで variant 詳細（UL 配置、アンテナ enum）。</string>
+    <string name="starting">起動中</string>
+    <string name="checking_root">root 権限を確認中</string>
+    <string name="parsing_import">インポートしたファイルを解析中</string>
+    <string name="no_root">su が root 権限を許可しませんでした</string>
+    <string name="listing_cards">ファームウェア内の RF card を一覧中</string>
+    <string name="no_cards">ファームウェアパーティションに RF card ファイルが見つかりません</string>
+    <string name="reading_files">%1$d 件のカードファイルを読み取り解析中</string>
+    <string name="unparseable">カードファイルを解析できませんでした</string>
+    <string name="reading_scan">モデムの RF スキャン結果を読み取り中</string>
+    <string name="scan_missing">RF スキャンファイルがないか解析できないため、有効なカードを確認できません。</string>
+    <string name="scan_ambiguous">スキャン結果 %1$d は新式カード %2$s と旧式カード %3$s の両方に一致します。旧式カードを有効として表示します。</string>
+    <string name="scan_no_file">スキャンはカード %1$d を指していますが、ファームウェアに対応するファイルがありません。</string>
+    <string name="efs_override">有効なのは EFS override 版（%1$s）で、ファームウェア原本ではありません。</string>
+    <string name="scan_failed">RF スキャンを読み取れませんでした（%1$s）。すべてのカードを表示します。</string>
+    <string name="cannot_read">%1$s：読み取れません</string>
+    <string name="unknown_format">認識できない RF card 形式です</string>
+    <string name="no_parseable_files">解析できるファイルがありません</string>
+    <string name="import_note">インポートモード：有効なカードは不明です。</string>
+    <string name="import_img">.img をインポート</string>
+    <string name="parsing_img">イメージから RF card を抽出中</string>
+    <string name="no_cards_in_img">このイメージに RF card ファイルが見つかりません（image/modem_pr/... を想定）</string>
+    <string name="img_note">インポートモード（modem.img）：有効なカードは不明です。</string>
+</resources>

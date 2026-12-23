@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">للقراءة فقط: يعرض تركيبات CA التي تعلنها كل RF card. لا يتم تغيير أي إعداد في الهاتف.</string>
+    <string name="detect_failed">فشل الكشف التلقائي</string>
+    <string name="detect_failed_hint">يحتاج الكشف التلقائي إلى root: ملفات البطاقات في قسم البرنامج الثابت، ورقم البطاقة النشطة يأتي من فحص RF في المودم. بدون root، استورد ملفات .mbn.</string>
+    <string name="retry">إعادة الكشف</string>
+    <string name="import_mbn">استيراد .mbn</string>
+    <string name="redetect">إعادة الكشف</string>
+    <string name="active_card">RF card النشطة: %1$s</string>
+    <string name="active_unknown">تعذر تأكيد البطاقة النشطة (انقر بطاقة بالأسفل لعرضها)</string>
+    <string name="all_cards">كل البطاقات (%1$d) — انقر للتفاصيل</string>
+    <string name="active_badge"> ● نشطة</string>
+    <string name="legacy_card">بطاقة قديمة</string>
+    <string name="modern_card">بطاقة جديدة</string>
+    <string name="counts">%1$s · LTE %2$d · EN-DC %3$d · NR-CA %4$d</string>
+    <string name="back_home">← رجوع</string>
+    <string name="kind_counts">%1$s (%2$d نوع / %3$d تركيبة)</string>
+    <string name="search_hint">ابحث عن التركيبات، مثال 41C أو n78</string>
+    <string name="showing">عرض %1$d نوع؛ انقر لرؤية تفاصيل variant (موضع UL، الهوائيات).</string>
+    <string name="starting">جارٍ البدء</string>
+    <string name="checking_root">التحقق من صلاحية root</string>
+    <string name="parsing_import">تحليل الملفات المستوردة</string>
+    <string name="no_root">لم يمنح su صلاحية root</string>
+    <string name="listing_cards">سرد RF card في البرنامج الثابت</string>
+    <string name="no_cards">لم يتم العثور على ملفات RF card في قسم البرنامج الثابت</string>
+    <string name="reading_files">قراءة وتحليل %1$d ملف بطاقة</string>
+    <string name="unparseable">تعذر تحليل أي ملف بطاقة</string>
+    <string name="reading_scan">قراءة فحص RF من المودم</string>
+    <string name="scan_missing">ملف فحص RF مفقود أو غير قابل للتحليل؛ لا يمكن تأكيد البطاقة النشطة.</string>
+    <string name="scan_ambiguous">نتيجة الفحص %1$d تطابق البطاقة الجديدة %2$s والقديمة %3$s؛ تُعرض القديمة كنشطة.</string>
+    <string name="scan_no_file">يشير الفحص إلى البطاقة %1$d، لكن لا يوجد ملف مطابق في البرنامج الثابت.</string>
+    <string name="efs_override">البطاقة النشطة هي نسخة EFS override (%1$s)، وليست الأصلية.</string>
+    <string name="scan_failed">تعذرت قراءة فحص RF (%1$s). عرض كل البطاقات.</string>
+    <string name="cannot_read">%1$s: لا يمكن القراءة</string>
+    <string name="unknown_format">تنسيق RF card غير معروف</string>
+    <string name="no_parseable_files">لا توجد ملفات قابلة للتحليل</string>
+    <string name="import_note">وضع الاستيراد: البطاقة النشطة غير معروفة.</string>
+    <string name="import_img">استيراد .img</string>
+    <string name="parsing_img">استخراج RF card من الصورة</string>
+    <string name="no_cards_in_img">لا توجد ملفات RF card في هذه الصورة (المتوقع image/modem_pr/...)</string>
+    <string name="img_note">وضع الاستيراد (modem.img): البطاقة النشطة غير معروفة.</string>
+</resources>

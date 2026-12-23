@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">Только чтение: показывает комбинации CA, заявленные каждой RF card. Настройки телефона не меняются.</string>
+    <string name="detect_failed">Автоопределение не удалось</string>
+    <string name="detect_failed_hint">Для автоопределения нужен root: файлы карт находятся в разделе прошивки, а номер активной карты берётся из RF-сканирования модема. Без root импортируйте файлы .mbn.</string>
+    <string name="retry">Повторить определение</string>
+    <string name="import_mbn">Импорт .mbn</string>
+    <string name="redetect">Определить заново</string>
+    <string name="active_card">Активная RF card: %1$s</string>
+    <string name="active_unknown">Не удалось подтвердить активную карту (нажмите карту ниже)</string>
+    <string name="all_cards">Все карты (%1$d) — нажмите для деталей</string>
+    <string name="active_badge"> ● Активна</string>
+    <string name="legacy_card">Старая карта</string>
+    <string name="modern_card">Новая карта</string>
+    <string name="counts">%1$s · LTE %2$d · EN-DC %3$d · NR-CA %4$d</string>
+    <string name="back_home">← Назад</string>
+    <string name="kind_counts">%1$s (%2$d видов / %3$d комбинаций)</string>
+    <string name="search_hint">Поиск комбинаций, напр. 41C или n78</string>
+    <string name="showing">Показано видов: %1$d; нажмите, чтобы увидеть детали variant (UL, антенны).</string>
+    <string name="starting">Запуск</string>
+    <string name="checking_root">Проверка root-доступа</string>
+    <string name="parsing_import">Разбор импортированных файлов</string>
+    <string name="no_root">su не предоставил root-доступ</string>
+    <string name="listing_cards">Список RF card в прошивке</string>
+    <string name="no_cards">Файлы RF card не найдены в разделе прошивки</string>
+    <string name="reading_files">Чтение и разбор файлов карт: %1$d</string>
+    <string name="unparseable">Ни один файл карты не удалось разобрать</string>
+    <string name="reading_scan">Чтение RF-сканирования модема</string>
+    <string name="scan_missing">Файл RF-сканирования отсутствует или не читается; активную карту подтвердить нельзя.</string>
+    <string name="scan_ambiguous">Результат сканирования %1$d соответствует и новой карте %2$s, и старой %3$s; активной показана старая.</string>
+    <string name="scan_no_file">Сканирование указывает на карту %1$d, но соответствующего файла в прошивке нет.</string>
+    <string name="efs_override">Активна версия EFS override (%1$s), а не оригинал из прошивки.</string>
+    <string name="scan_failed">Не удалось прочитать RF-сканирование (%1$s). Показаны все карты.</string>
+    <string name="cannot_read">%1$s: не читается</string>
+    <string name="unknown_format">Нераспознанный формат RF card</string>
+    <string name="no_parseable_files">Нет файлов для разбора</string>
+    <string name="import_note">Режим импорта: активная карта неизвестна.</string>
+    <string name="import_img">Импорт .img</string>
+    <string name="parsing_img">Извлечение RF card из образа</string>
+    <string name="no_cards_in_img">В этом образе нет файлов RF card (ожидается image/modem_pr/...)</string>
+    <string name="img_note">Режим импорта (modem.img): активная карта неизвестна.</string>
+</resources>
